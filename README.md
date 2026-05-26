@@ -1,7 +1,8 @@
 # Projet d'Analyse Décisionnelle — Segmentation Client & Market Basket Analysis
 
-**Auteur : Yassine Chahin**  
-**Contexte : Projet BI et Data Mining**  
+**Auteurs : Yassine Ezzedine & Chahin Lahirech**  
+**Établissement : FSEGN (Faculté des Sciences Économiques et de Gestion de Nantes)**  
+**Contexte : Projet académique — BI et Data Mining**  
 **Technologies : Python 3.12, Scikit-Learn, MLxtend, PyQt5, Pandas, Matplotlib**
 
 ---

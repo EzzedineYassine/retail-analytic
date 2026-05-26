@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Pipeline d'analyse RFM et Market Basket Analysis
-Auteur : Yassine Chahin
+Auteurs : Yassine Ezzedine & Chahin Lahirech - FSEGN
 Description : Segmentation client (K-Means) + Règles d'association (Apriori)
 """
 

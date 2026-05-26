@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 Interface décisionnelle — Analyse Retail
-Auteur : Yassine Chahin
+Auteurs : Yassine Ezzedine & Chahin Lahirech - FSEGN
 Module : Visualisation interactive des segments RFM et règles d'association
 """
 
